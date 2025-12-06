@@ -1,7 +1,7 @@
 #pragma once
 #include <Arduino.h>
 //---------------------U are gayyyy :3 UwU --------
-// nvm
+// nvm I wanna go sleep
 class gfTimer
 {
 public:
